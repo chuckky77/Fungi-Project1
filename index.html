@@ -1,11 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fungi</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fungi-Sense Nano | ตรวจจับเชื้อราอัจฉริยะ</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <h1>Hello, World</h1>
+
+  <header>
+    <h1>🧫 Fungi-Sense Nano</h1>
+    <p class="subtitle">นวัตกรรมแถบตรวจจับเชื้อราด้วยนาโนเทคโนโลยีและ AI วิเคราะห์สี</p>
+  </header>
+
+  <main>
+    <section class="upload-card">
+      <h2>📷 อัปโหลดภาพแถบตรวจเชื้อรา</h2>
+      <input type="file" id="imageInput" accept="image/*">
+      <canvas id="canvas"></canvas>
+      <button id="analyzeBtn">🔍 วิเคราะห์สี</button>
+      <div class="color-display">
+        <p id="colorResult">🎨 สีเฉลี่ย: -</p>
+      </div>
+      <div id="resultBox">
+        <h3>ผลการตรวจ</h3>
+        <p id="resultText">ยังไม่มีข้อมูล</p>
+        <div class="risk-bar">
+          <div id="riskLevel"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Fungi-Sense Nano | Smart Bio-Detection Platform</p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
